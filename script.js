@@ -73,6 +73,11 @@ function createSection(title) {
   return section;
 }
 
+const loadButton = document.querySelector("#load-resume");
+
+function loadResume() {
+  resume.replaceChildren();
+
 const hero = makeElement("header", "hero");
 hero.append(makeElement("h1", "", resumeData.name));
 hero.append(makeElement("p", "role", resumeData.title));
@@ -114,3 +119,9 @@ const interestsList = makeElement("ul", "skills");
 resumeData.interests.forEach((interest) => interestsList.append(makeElement("li", "", interest)));
 interestsSection.append(interestsList);
 resume.append(interestsSection);
+
+  loadButton.textContent = "Resume Loaded";
+  loadButton.disabled = true;
+}
+
+loadButton.addEventListener("click", loadResume);

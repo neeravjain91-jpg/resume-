@@ -101,3 +101,35 @@ li + li { margin-top: 5px; }
   .item-header { display: block; }
   .item-meta { white-space: normal; }
 }
+
+
+.load-panel {
+  display: flex;
+  justify-content: center;
+  max-width: 900px;
+  margin: 0 auto 18px;
+}
+
+#load-resume {
+  border: 0;
+  border-radius: 8px;
+  padding: 12px 22px;
+  background: var(--accent);
+  color: #ffffff;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 700;
+}
+
+#load-resume:hover,
+#load-resume:focus-visible { background: #1d4ed8; }
+
+#load-resume:focus-visible {
+  outline: 3px solid #93c5fd;
+  outline-offset: 3px;
+}
+
+#load-resume:disabled {
+  cursor: default;
+  background: #64748b;
+}
